@@ -45,4 +45,9 @@ int main() {
         cout << num[i] << " ";
         }
 
-   
+    cout << endl;
+
+    cout << "First and last numbers: " << num[0] << " " << num[9] << endl;
+
+    return 0;
+    }
