@@ -27,4 +27,16 @@ int main() {
             }
         }
 
-	cout << endl;
+	cout << endl; 
+    
+    cout << "The even numbers are: ";
+
+    for (int i = 0; i < 10; i++) {
+        if (num[i] % 2 == 0) {
+            cout << num[i] << " ";
+            }
+        }
+
+    cout << endl;
+
+    
