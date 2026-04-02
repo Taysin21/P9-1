@@ -8,8 +8,10 @@ int main() {
     int num[10];
 
     for (int i = 0; i < 10; i++) {
-        num[i] = rand() % 10000;
+        num[i] = rand() % 9000 + 1000;
         }
+
+    cout << "The random numbers are: ";
 
     for (int i = 0; i < 10; i++) {
         cout << num[i] << " ";
@@ -17,5 +19,12 @@ int main() {
 
     cout << endl;
 
-    return 0;
-    }
+	cout << "The even indexed numbers are: ";
+
+    for (int i = 0; i < 10; i += 2) {
+		if (i % 2 == 0) {
+            cout << num[i] << " ";
+            }
+        }
+
+	cout << endl;
